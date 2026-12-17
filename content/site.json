@@ -1,0 +1,586 @@
+{
+  "_readme": "كل نصوص الموقع هنا. عدّلي النص بين علامتي التنصيص فقط، واحفظي الملف. كل نص مكتوب مرتين: ar للعربية و en للإنجليزية.",
+  "meta": {
+    "title": {
+      "ar": "نورهان متولي | حلول رقمية — تكنولوجيا التعليم والتصميم التعليمي",
+      "en": "Nourhan Matwally | Digital Solutions — Educational Technology & Instructional Design"
+    },
+    "description": {
+      "ar": "حلول تعليمية وبحثية ورقمية تجمع بين المعرفة الأكاديمية والإبداع والتكنولوجيا.",
+      "en": "Educational, research and digital solutions that bring academic knowledge, design and technology together."
+    }
+  },
+  "a11y": {
+    "skip": {
+      "ar": "تخطي إلى المحتوى",
+      "en": "Skip to content"
+    },
+    "menuOpen": {
+      "ar": "فتح القائمة",
+      "en": "Open menu"
+    },
+    "menuClose": {
+      "ar": "إغلاق القائمة",
+      "en": "Close menu"
+    },
+    "langGroup": {
+      "ar": "تغيير اللغة",
+      "en": "Change language"
+    },
+    "soon": {
+      "ar": "قريبًا",
+      "en": "Soon"
+    },
+    "close": {
+      "ar": "إغلاق",
+      "en": "Close"
+    },
+    "mainNav": {
+      "ar": "القائمة الرئيسية",
+      "en": "Main menu"
+    }
+  },
+  "brand": {
+    "name": "NOURHAN MATWALLY",
+    "sub": "DIGITAL SOLUTIONS",
+    "tagline": {
+      "ar": "تعلّم. بحث. تصميم رقمي.",
+      "en": "Learning. Research. Digital Design."
+    }
+  },
+  "nav": {
+    "home": {
+      "ar": "الرئيسية",
+      "en": "Home"
+    },
+    "about": {
+      "ar": "من أنا",
+      "en": "About"
+    },
+    "services": {
+      "ar": "الخدمات",
+      "en": "Services"
+    },
+    "portfolio": {
+      "ar": "أعمالي",
+      "en": "Portfolio"
+    },
+    "resources": {
+      "ar": "الموارد",
+      "en": "Resources"
+    },
+    "insights": {
+      "ar": "المقالات",
+      "en": "Insights"
+    },
+    "contact": {
+      "ar": "تواصل",
+      "en": "Contact"
+    }
+  },
+  "hero": {
+    "eyebrow": "EDUCATION • RESEARCH • DESIGN",
+    "title": {
+      "ar": "نحوّل الأفكار إلى حلول رقمية مؤثرة.",
+      "en": "Turning ideas into digital solutions that matter."
+    },
+    "lead": {
+      "ar": "حلول تعليمية وبحثية ورقمية تجمع بين المعرفة الأكاديمية والإبداع والتكنولوجيا.",
+      "en": "Educational, research and digital solutions that bring academic knowledge, creativity and technology together."
+    },
+    "ctaPrimary": {
+      "ar": "استكشف الخدمات",
+      "en": "Explore services"
+    },
+    "ctaSecondary": {
+      "ar": "شاهد أعمالي",
+      "en": "See my work"
+    },
+    "panelLabel": {
+      "ar": "مجالات العمل",
+      "en": "Areas of work"
+    },
+    "panelItems": [
+      {
+        "ar": "تكنولوجيا التعليم",
+        "en": "Educational technology"
+      },
+      {
+        "ar": "التصميم التعليمي",
+        "en": "Instructional design"
+      },
+      {
+        "ar": "البحث والتصميم الرقمي",
+        "en": "Research & digital design"
+      }
+    ],
+    "panelNote": {
+      "ar": "أساس واحد، وامتدادات طبيعية له.",
+      "en": "One foundation, and natural extensions of it."
+    }
+  },
+  "services": {
+    "eyebrow": {
+      "ar": "ما الذي يمكنني تقديمه لك؟",
+      "en": "What I can do for you"
+    },
+    "title": {
+      "ar": "خدمات متكاملة، ورؤية واحدة",
+      "en": "Connected services, one point of view"
+    },
+    "lead": {
+      "ar": "تخصصي الأساسي هو تكنولوجيا التعليم والتصميم التعليمي. الخدمات الأخرى امتداد لهذا التخصص، لا قائمة منفصلة عنه.",
+      "en": "My core practice is educational technology and instructional design. The other services extend it rather than sit beside it."
+    },
+    "coreTag": {
+      "ar": "التخصص الأساسي",
+      "en": "Core practice"
+    },
+    "supportTag": {
+      "ar": "امتداد للتخصص",
+      "en": "Extension"
+    },
+    "cardAction": {
+      "ar": "اطلبي هذه الخدمة",
+      "en": "Request this service"
+    },
+    "items": [
+      {
+        "title": {
+          "ar": "التصميم التعليمي",
+          "en": "Instructional Design"
+        },
+        "scope": {
+          "ar": "بيئات تعلّم ومقررات إلكترونية",
+          "en": "Learning environments and e-courses"
+        },
+        "desc": {
+          "ar": "أحوّل المحتوى العلمي إلى تجربة تعلّم منظّمة: أهداف واضحة، ووحدات متدرّجة، وأنشطة يمكن قياس نتائجها.",
+          "en": "I turn subject matter into a structured learning experience: clear objectives, sequenced units, and activities whose results can be measured."
+        },
+        "featured": true
+      },
+      {
+        "title": {
+          "ar": "التصميم الرقمي",
+          "en": "Digital Design"
+        },
+        "scope": {
+          "ar": "عروض وكتب وأدلة إلكترونية",
+          "en": "Presentations, books and e-guides"
+        },
+        "desc": {
+          "ar": "أصمّم مادة تُقرأ بسهولة وتبدو متقنة، بهوية بصرية واحدة تحافظ على اتساق المحتوى.",
+          "en": "I design material that reads easily and looks considered, held together by one consistent visual identity."
+        },
+        "featured": false
+      },
+      {
+        "title": {
+          "ar": "الخدمات البحثية",
+          "en": "Research Services"
+        },
+        "scope": {
+          "ar": "تنسيق وتحليل إحصائي",
+          "en": "Formatting and statistical analysis"
+        },
+        "desc": {
+          "ar": "أنظّم البحث وأدواته: تنسيق المراجع، وترتيب الفصول، وتحليل إحصائي بلغة واضحة وغير مبهمة.",
+          "en": "I organise research and its instruments: reference formatting, chapter structure, and statistical analysis explained in plain terms."
+        },
+        "featured": false
+      },
+      {
+        "title": {
+          "ar": "الحلول الرقمية",
+          "en": "Digital Solutions"
+        },
+        "scope": {
+          "ar": "تنظيم وإدارة المحتوى",
+          "en": "Content organisation and management"
+        },
+        "desc": {
+          "ar": "أرتّب المحتوى وأدير أدواته اليومية، من تنظيم الملفات إلى إعداد مساحات عمل رقمية واضحة.",
+          "en": "I organise content and the tools around it, from file structure to setting up clear digital workspaces."
+        },
+        "featured": false
+      }
+    ]
+  },
+  "portfolio": {
+    "eyebrow": {
+      "ar": "أعمالي",
+      "en": "Portfolio"
+    },
+    "title": {
+      "ar": "مشروعات مختارة",
+      "en": "Selected work"
+    },
+    "lead": {
+      "ar": "أمثلة توضيحية تُظهر أسلوب العمل والتخطيط البصري. هذه نماذج مصمّمة للعرض وليست مشاريع منفّذة لعملاء.",
+      "en": "Illustrative samples that show how the work is planned and laid out. These are design samples, not completed client projects."
+    },
+    "badge": {
+      "ar": "نموذج",
+      "en": "Sample"
+    },
+    "filters": [
+      {
+        "id": "all",
+        "label": {
+          "ar": "الكل",
+          "en": "All"
+        }
+      },
+      {
+        "id": "instructional",
+        "label": {
+          "ar": "التصميم التعليمي",
+          "en": "Instructional design"
+        }
+      },
+      {
+        "id": "digital",
+        "label": {
+          "ar": "التصميم الرقمي",
+          "en": "Digital design"
+        }
+      },
+      {
+        "id": "research",
+        "label": {
+          "ar": "الخدمات البحثية",
+          "en": "Research"
+        }
+      },
+      {
+        "id": "solutions",
+        "label": {
+          "ar": "الحلول الرقمية",
+          "en": "Digital solutions"
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "p1",
+        "cat": "instructional",
+        "cover": "assets/img/sample-01.svg",
+        "title": {
+          "ar": "بيئة تعلّم إلكترونية",
+          "en": "E-learning environment"
+        },
+        "meta": {
+          "ar": "نموذج لتخطيط وحدة تعلّم كاملة",
+          "en": "Sample layout for a full learning unit"
+        }
+      },
+      {
+        "id": "p2",
+        "cat": "digital",
+        "cover": "assets/img/sample-02.svg",
+        "title": {
+          "ar": "دليل إلكتروني",
+          "en": "E-guide"
+        },
+        "meta": {
+          "ar": "نموذج لصفحات دليل رقمي",
+          "en": "Sample pages for a digital guide"
+        }
+      },
+      {
+        "id": "p3",
+        "cat": "instructional",
+        "cover": "assets/img/sample-03.svg",
+        "title": {
+          "ar": "مسار تعلّم متكامل",
+          "en": "Learning pathway"
+        },
+        "meta": {
+          "ar": "نموذج لخطة مسار تدريبي",
+          "en": "Sample plan for a training pathway"
+        }
+      },
+      {
+        "id": "p4",
+        "cat": "research",
+        "cover": "assets/img/sample-04.svg",
+        "title": {
+          "ar": "ملخص نتائج تحليل",
+          "en": "Analysis summary"
+        },
+        "meta": {
+          "ar": "نموذج لعرض نتائج إحصائية",
+          "en": "Sample presentation of statistical results"
+        }
+      },
+      {
+        "id": "p5",
+        "cat": "digital",
+        "cover": "assets/img/sample-05.svg",
+        "title": {
+          "ar": "عرض تقديمي تدريبي",
+          "en": "Training deck"
+        },
+        "meta": {
+          "ar": "نموذج لشرائح عرض تعليمي",
+          "en": "Sample slides for a teaching deck"
+        }
+      },
+      {
+        "id": "p6",
+        "cat": "solutions",
+        "cover": "assets/img/sample-06.svg",
+        "title": {
+          "ar": "خطة تنظيم محتوى",
+          "en": "Content structure plan"
+        },
+        "meta": {
+          "ar": "نموذج لهيكلة مكتبة محتوى",
+          "en": "Sample structure for a content library"
+        }
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": {
+      "ar": "من أنا",
+      "en": "About"
+    },
+    "title": {
+      "ar": "أخصائية تكنولوجيا تعليم ومصمّمة تعليمية",
+      "en": "Educational Technology Specialist and Instructional Designer"
+    },
+    "bio1": {
+      "ar": "أعمل على تحويل المحتوى الأكاديمي إلى مواد رقمية واضحة وقابلة للاستخدام، مع المعلمين والمؤسسات والباحثين. أبدأ دائمًا من الهدف التعليمي، ثم أبني التصميم حوله.",
+      "en": "I turn academic content into clear, usable digital material, working with teachers, institutions and researchers. I always start from the learning objective and build the design around it."
+    },
+    "bio2": {
+      "ar": "خبرتي في تكنولوجيا التعليم هي أصل العمل؛ والتصميم الرقمي والخدمات البحثية والحلول الإدارية امتداد لها، تستخدم المنهج نفسه: فهم المحتوى، ثم تنظيمه، ثم تقديمه بصورة تُفهم من أول مرة.",
+      "en": "My grounding in educational technology is where the work begins. Digital design, research services and administrative solutions extend it and use the same method: understand the content, structure it, then present it so it is understood the first time."
+    },
+    "link": {
+      "ar": "المزيد عني",
+      "en": "More about me"
+    },
+    "portraitNote": {
+      "ar": "مكان الصورة الشخصية",
+      "en": "Portrait placeholder"
+    },
+    "facts": [
+      {
+        "k": {
+          "ar": "التخصص",
+          "en": "Specialism"
+        },
+        "v": {
+          "ar": "تكنولوجيا التعليم",
+          "en": "Educational technology"
+        }
+      },
+      {
+        "k": {
+          "ar": "المنهج",
+          "en": "Method"
+        },
+        "v": {
+          "ar": "تصميم تعليمي مبني على الأهداف",
+          "en": "Objective-led instructional design"
+        }
+      },
+      {
+        "k": {
+          "ar": "اللغة",
+          "en": "Languages"
+        },
+        "v": {
+          "ar": "العربية والإنجليزية",
+          "en": "Arabic and English"
+        }
+      }
+    ]
+  },
+  "skills": {
+    "eyebrow": {
+      "ar": "الأدوات",
+      "en": "Tools"
+    },
+    "title": {
+      "ar": "المهارات والأدوات",
+      "en": "Skills and tools"
+    },
+    "lead": {
+      "ar": "أدوات أعمل بها يوميًا في التصميم والتعلّم والتحليل.",
+      "en": "The tools I use daily for design, learning and analysis."
+    },
+    "items": [
+      "PowerPoint",
+      "Canva",
+      "Google Classroom",
+      "Google Forms",
+      "Padlet",
+      "SPSS",
+      "AI Tools"
+    ]
+  },
+  "why": {
+    "eyebrow": {
+      "ar": "طريقة العمل",
+      "en": "How I work"
+    },
+    "title": {
+      "ar": "لماذا العمل معي",
+      "en": "Why work with me"
+    },
+    "items": [
+      {
+        "title": {
+          "ar": "معرفة أكاديمية",
+          "en": "Academic grounding"
+        },
+        "desc": {
+          "ar": "خلفية في تكنولوجيا التعليم والتصميم التعليمي، لا تصميم شكلي فقط.",
+          "en": "A background in educational technology and instructional design, not decoration alone."
+        }
+      },
+      {
+        "title": {
+          "ar": "مسارات عمل منظّمة",
+          "en": "Structured workflows"
+        },
+        "desc": {
+          "ar": "خطوات واضحة من الفكرة إلى التسليم، بمراجعات ومواعيد محدّدة.",
+          "en": "Clear steps from idea to delivery, with defined reviews and dates."
+        }
+      },
+      {
+        "title": {
+          "ar": "اهتمام بالتفاصيل",
+          "en": "Attention to detail"
+        },
+        "desc": {
+          "ar": "ضبط للنص والتنسيق والاتجاه، خصوصًا في المحتوى العربي وثنائي اللغة.",
+          "en": "Care with text, layout and text direction, especially in Arabic and bilingual content."
+        }
+      },
+      {
+        "title": {
+          "ar": "حلول رقمية عملية",
+          "en": "Practical digital solutions"
+        },
+        "desc": {
+          "ar": "ملفات وأدوات تعمل فعليًا، ويمكن تحديثها بعد التسليم.",
+          "en": "Files and tools that actually work, and can be updated after handover."
+        }
+      },
+      {
+        "title": {
+          "ar": "تواصل مهني",
+          "en": "Professional communication"
+        },
+        "desc": {
+          "ar": "تحديثات منتظمة، ولغة واضحة، وحدود متفق عليها من البداية.",
+          "en": "Regular updates, plain language, and boundaries agreed from the start."
+        }
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": {
+      "ar": "تواصل",
+      "en": "Contact"
+    },
+    "title": {
+      "ar": "لديك مشروع؟ لنبدأ العمل عليه.",
+      "en": "Have a project? Let's start."
+    },
+    "lead": {
+      "ar": "أخبريني باحتياجك، وسنعمل على تحويل فكرتك إلى منتج رقمي متكامل.",
+      "en": "Tell me what you need, and we will turn the idea into a finished digital product."
+    },
+    "cta": {
+      "ar": "اطلب خدمة الآن",
+      "en": "Request a service"
+    },
+    "emailLabel": {
+      "ar": "البريد المهني",
+      "en": "Professional email"
+    },
+    "emailNote": {
+      "ar": "للاستفسار وطلبات العروض",
+      "en": "For enquiries and quotes"
+    }
+  },
+  "modal": {
+    "title": {
+      "ar": "طلب خدمة",
+      "en": "Service request"
+    },
+    "lead": {
+      "ar": "اختاري الخدمة واكتبي سطرًا عن احتياجك، وسيفتح لك بريدك رسالة جاهزة تُرسلينها بنفسك.",
+      "en": "Choose a service and add a line about what you need. Your mail app will open with the message ready to send."
+    },
+    "serviceLabel": {
+      "ar": "الخدمة",
+      "en": "Service"
+    },
+    "noteLabel": {
+      "ar": "عن احتياجك",
+      "en": "About your need"
+    },
+    "notePlaceholder": {
+      "ar": "مثال: أحتاج مقررًا إلكترونيًا لوحدة من ٤ دروس.",
+      "en": "Example: I need an e-course for a four-lesson unit."
+    },
+    "send": {
+      "ar": "فتح البريد لإرسال الطلب",
+      "en": "Open email with this request"
+    },
+    "cancel": {
+      "ar": "إلغاء",
+      "en": "Cancel"
+    },
+    "soonNote": {
+      "ar": "نموذج الطلب الكامل يأتي في المرحلة الثانية. حتى ذلك الحين، هذه الطريقة تُرسل الطلب إلى البريد مباشرة.",
+      "en": "The full request form arrives in Phase 2. Until then this sends your request straight to email."
+    }
+  },
+  "footer": {
+    "navTitle": {
+      "ar": "الموقع",
+      "en": "Site"
+    },
+    "contactTitle": {
+      "ar": "التواصل",
+      "en": "Contact"
+    },
+    "socialTitle": {
+      "ar": "حسابات",
+      "en": "Elsewhere"
+    },
+    "location": {
+      "ar": "مصر · عن بُعد",
+      "en": "Egypt · Remote"
+    },
+    "linkedin": {
+      "ar": "LinkedIn",
+      "en": "LinkedIn"
+    },
+    "linkedinNote": {
+      "ar": "يُضاف الرابط",
+      "en": "Link to come"
+    },
+    "copyright": {
+      "ar": "© 2026 نورهان متولي — حلول رقمية. جميع الحقوق محفوظة.",
+      "en": "© 2026 Nourhan Matwally — Digital Solutions. All rights reserved."
+    },
+    "phaseNote": {
+      "ar": "المرحلة الأولى: الهوية البصرية والصفحة الرئيسية. صفحات الخدمات والأعمال والموارد والمقالات تأتي بعد اعتمادها.",
+      "en": "Phase 1: brand identity and homepage. Service, portfolio, resources and article pages follow once this is approved."
+    },
+    "email": {
+      "ar": "البريد الإلكتروني",
+      "en": "Email"
+    }
+  }
+}
