@@ -1637,6 +1637,10 @@
     "connectTitle": {
       "ar": "الملف المهني",
       "en": "Professional profile"
+    },
+    "portraitAlt": {
+      "ar": "نورهان متولي في صورة شخصية",
+      "en": "Nourhan Matwally, portrait"
     }
   },
   "requestPage": {

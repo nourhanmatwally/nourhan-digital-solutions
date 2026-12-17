@@ -316,6 +316,11 @@ ABOUT_BODY = phero('aboutPage') + '''
       </div>
       <div>
         <div class="block">
+          <div class="about__media">
+            <img id="aboutPortrait" src="assets/img/portrait.jpg" alt="" width="692" height="865" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="block">
           <h2 class="block__h" data-i18n="aboutPage.langTitle"></h2>
           <div id="aboutLangs"></div>
         </div>
@@ -330,10 +335,6 @@ ABOUT_BODY = phero('aboutPage') + '''
         <div class="block">
           <h2 class="block__h" data-i18n="aboutPage.approachTitle"></h2>
           <ol class="steps" id="aboutApproach"></ol>
-        </div>
-        <div class="block">
-          <img src="assets/img/portrait-placeholder.svg" alt="" width="800" height="1000" loading="lazy" style="width:100%;border-radius:var(--r-md)">
-          <p class="about__note" data-i18n="about.portraitNote"></p>
         </div>
       </div>
     </div>
