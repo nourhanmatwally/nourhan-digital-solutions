@@ -369,8 +369,9 @@
       var n = document.querySelector(sel);
       if (n) n.textContent = val;
     };
-    fill('[data-project-title="' + slug + '"]', pick(project.title, lang));
-    fill('[data-project-summary="' + slug + '"]', pick(project.summary, lang));
+    fill('h1[data-project-title="' + slug + '"]', pick(project.title, lang));
+    fill('.crumbs [data-project-title="' + slug + '"]', pick(project.title, lang));
+    fill('p[data-project-summary="' + slug + '"]', pick(project.summary, lang));
     fill('[data-project-role="' + slug + '"]', pick(project.role, lang));
     fill('[data-project-period="' + slug + '"]', pick(project.period, lang));
     fill('[data-project-meta="' + slug + '"]', pick(project.meta, lang));
