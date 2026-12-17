@@ -599,3 +599,7 @@ html[lang="ar"] .model__sub{letter-spacing:0;text-transform:none;font-family:var
 .model__summary{color:var(--ivory)!important;margin-top:2px}
 .model__credit{margin-top:12px;font-size:var(--fs-xs);color:var(--muted)}
 @media (max-width:760px){.model__grid{grid-template-columns:1fr}.acro{grid-template-columns:1fr}}
+
+/* steps inside a narrow column (about page approach list) */
+.block .steps{grid-template-columns:repeat(2,1fr)}
+@media (max-width:640px){.block .steps{grid-template-columns:1fr}}
