@@ -647,7 +647,8 @@
     "email": {
       "ar": "البريد الإلكتروني",
       "en": "Email"
-    }
+    },
+    "linkedinUrl": "https://www.linkedin.com/in/nourhan-matwally/"
   },
   "ui": {
     "loading": {
@@ -1632,6 +1633,10 @@
     "ctaTitle": {
       "ar": "تريد أن تعرف إن كان عملي مناسبًا لمشروعك؟",
       "en": "Want to know whether this fits your project?"
+    },
+    "connectTitle": {
+      "ar": "الملف المهني",
+      "en": "Professional profile"
     }
   },
   "requestPage": {

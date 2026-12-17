@@ -132,7 +132,7 @@ def footer(base):
     <div class="footer__col">
       <p class="footer__h" data-i18n="footer.socialTitle"></p>
       <ul>
-        <li><span class="soon-link" aria-disabled="true"><span data-i18n="footer.linkedin"></span><em data-i18n="footer.linkedinNote"></em></span></li>
+        <li><a href="https://www.linkedin.com/in/nourhan-matwally/" target="_blank" rel="noopener" data-i18n="footer.linkedin"></a></li>
         <li><a href="mailto:nourhanmatwally09@gmail.com" data-i18n="footer.email"></a></li>
       </ul>
     </div>
@@ -322,6 +322,10 @@ ABOUT_BODY = phero('aboutPage') + '''
         <div class="block">
           <h2 class="block__h" data-i18n="aboutPage.memberTitle"></h2>
           <p id="aboutMember"></p>
+        </div>
+        <div class="block">
+          <h2 class="block__h" data-i18n="aboutPage.connectTitle"></h2>
+          <p><a class="btn btn--ghost" href="https://www.linkedin.com/in/nourhan-matwally/" target="_blank" rel="noopener">LinkedIn</a></p>
         </div>
         <div class="block">
           <h2 class="block__h" data-i18n="aboutPage.approachTitle"></h2>
