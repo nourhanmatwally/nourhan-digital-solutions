@@ -49,3 +49,29 @@ content/site.json
 - رابط LinkedIn.
 - صورة شخصية احترافية.
 - روابط التواصل الاجتماعي الأخرى إن أردتِها (واتساب أو Behance مثلًا).
+
+## Pages and where their text lives (Phase 2)
+
+The site is now several pages. Each page's text sits in `content/site.json` under a
+section with a matching name, so you never edit HTML.
+
+| Page | File | Text lives in |
+| --- | --- | --- |
+| Home | `index.html` | `hero`, `services`, `portfolio`, `about`, `skills`, `why`, `contact` |
+| Services | `services.html` | `servicesPage` (four units, each with `deliverables`) |
+| Portfolio | `portfolio.html` | `portfolioPage`, `projects` |
+| SKIP case study | `work/skip.html` | `projects` entry with `"slug": "skip"` |
+| Digital guide | `work/e-guide.html` | `projects` entry with `"slug": "e-guide"` |
+| About | `about.html` | `aboutPage` |
+| Request | `request.html` | `requestPage`, and `form` for the endpoint |
+
+### Filling a content slot
+
+Where the SKIP or guide page shows a dashed box, that section has no text yet. Put your
+text between the quotes in that field (for example `"problem": { "ar": "...", "en": "..." }`)
+and the box disappears. `results` stays empty until there is something real to say.
+
+### The request form
+
+Requests arrive in a Google Sheet and by email. The connection is the `form` block in
+`content/site.json`; see `form/README.md` if it ever needs to change.

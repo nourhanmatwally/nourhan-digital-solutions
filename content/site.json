@@ -8,6 +8,68 @@
     "description": {
       "ar": "حلول تعليمية وبحثية ورقمية تجمع بين المعرفة الأكاديمية والإبداع والتكنولوجيا.",
       "en": "Educational, research and digital solutions that bring academic knowledge, design and technology together."
+    },
+    "pages": {
+      "home": {
+        "title": {
+          "ar": "نورهان متولي | حلول رقمية — تكنولوجيا التعليم والتصميم التعليمي",
+          "en": "Nourhan Matwally | Digital Solutions — Educational Technology & Instructional Design"
+        },
+        "description": {
+          "ar": "حلول تعليمية وبحثية ورقمية تجمع بين المعرفة الأكاديمية والإبداع والتكنولوجيا.",
+          "en": "Educational, research and digital solutions that bring academic knowledge, design and technology together."
+        }
+      },
+      "services": {
+        "title": {
+          "ar": "الخدمات — نورهان متولي",
+          "en": "Services — Nourhan Matwally"
+        },
+        "description": {
+          "ar": "أربع وحدات خدمة: التصميم التعليمي، التصميم الرقمي، الخدمات البحثية، الحلول الرقمية.",
+          "en": "Four service units: instructional design, digital design, research services, digital solutions."
+        }
+      },
+      "portfolio": {
+        "title": {
+          "ar": "أعمالي — نورهان متولي",
+          "en": "Portfolio — Nourhan Matwally"
+        },
+        "description": {
+          "ar": "دراسة حالة SKIP وأعمال مختارة في التصميم التعليمي والرقمي.",
+          "en": "The SKIP case study and selected work in instructional and digital design."
+        }
+      },
+      "about": {
+        "title": {
+          "ar": "من أنا — نورهان متولي",
+          "en": "About — Nourhan Matwally"
+        },
+        "description": {
+          "ar": "أخصائية تكنولوجيا تعليم ومصممة تعليمية: المؤهلات والخبرة والأدوات.",
+          "en": "Educational technology specialist and instructional designer: qualifications, experience and tools."
+        }
+      },
+      "request": {
+        "title": {
+          "ar": "طلب خدمة — نورهان متولي",
+          "en": "Request a service — Nourhan Matwally"
+        },
+        "description": {
+          "ar": "أرسل تفاصيل مشروعك وأرد خلال يوم عمل.",
+          "en": "Send your project details and get a reply within one working day."
+        }
+      },
+      "work": {
+        "title": {
+          "ar": "دراسة حالة — نورهان متولي",
+          "en": "Case study — Nourhan Matwally"
+        },
+        "description": {
+          "ar": "كيف صُمم العمل، ولماذا بهذا الترتيب.",
+          "en": "How the work was designed, and why in that order."
+        }
+      }
     }
   },
   "a11y": {
@@ -76,6 +138,10 @@
     "contact": {
       "ar": "تواصل",
       "en": "Contact"
+    },
+    "request": {
+      "ar": "طلب خدمة",
+      "en": "Request a service"
     }
   },
   "hero": {
@@ -926,23 +992,283 @@
       "cover": "assets/img/sample-01.svg",
       "detail": {
         "problem": {
-          "ar": "",
-          "en": ""
+          "ar": "الطالب ينتقل من التعلّم التقليدي داخل الفصل المدرسي إلى فصل إلكتروني، والانتقال نفسه هو نقطة التصميم: المنصة موجودة، أما المهارة التي تجعل التعلّم داخلها ممكنًا فليست مفترضة. لذلك بُني المقرر كبيئة تعلّم تشاركية تُدرّب الطالب على الفصل الرقمي خطوة بخطوة، لا كأرشيف مواد تُرفع إلى Classroom.",
+          "en": "A student moves from traditional learning in an ordinary classroom into an electronic one, and the move itself is the design problem: the platform exists, but the skill that makes learning inside it possible cannot be assumed. The course was therefore built as a participatory learning environment that trains the student in the digital classroom step by step, not as an archive of material uploaded to Classroom."
         },
         "audience": {
-          "ar": "",
-          "en": ""
+          "ar": "طلاب الصف الأول الإعدادي، في الفصل الدراسي الثاني من العام الدراسي السابق. كنت معلمة الصف وموجهته في الوقت نفسه، فالتصميم والتنفيذ والمتابعة كانوا في يد واحدة، وهذا ما سمح بتعديل التسلسل أثناء سير المقرر.",
+          "en": "First-year preparatory students, in the second term of the previous academic year. I was both the class teacher and its supervisor, so design, delivery and follow-up sat in one hand, which is what made it possible to adjust the sequence while the course was running."
         },
         "approach": {
-          "ar": "",
-          "en": ""
+          "ar": "ست وحدات، كل وحدة بالبنية نفسها: فيديو قصير يوضح المهارة، ثم شرح المفهوم، ثم أهداف تعلّم مكتوبة مع دليل PDF، ثم لمحة سريعة على أداة رقمية، ثم مهمة يؤديها الطالب، ثم مساحة مشاركة أو تأمل. قبل الوحدة الأولى تأتي طبقة المجتمع: قواعد التشارك، وجُمل جاهزة تساعد الطالب على كتابة تعليق مفيد. الاسم نفسه يحمل التصميم: S للمشاركة، K لبناء المعرفة، I للتفاعل، P للممارسة، والإطار النظري هو البنائية الاجتماعية والتعلّم التشاركي.",
+          "en": "Six modules, each with the same structure: a short video that shows the skill, then the concept explained, then written learning objectives with a PDF guide, then a quick look at one digital tool, then a task the student performs, then a space to share or reflect. Before Module 1 sits the community layer: participation rules and ready-made sentence starters that help a student write a useful comment. The name carries the design: S for Share, K for Knowledge Building, I for Interaction, P for Practice, with social constructivism and participatory learning as the frame."
         },
-        "modules": [],
-        "tools": [],
+        "modules": [
+          {
+            "title": {
+              "ar": "مدخل إلى الفصل الرقمي",
+              "en": "Introduction to the digital classroom"
+            },
+            "desc": {
+              "ar": "ما الفصل الافتراضي، وكيف يختلف عن الفصل التقليدي، وكيف تُستخدم أقسام Classroom.",
+              "en": "What a virtual classroom is, how it differs from a traditional one, and how the parts of Classroom are used."
+            },
+            "parts": [
+              {
+                "ar": "فيديو تعريفي",
+                "en": "Introductory video"
+              },
+              {
+                "ar": "مفهوم الفصل الافتراضي",
+                "en": "The concept"
+              },
+              {
+                "ar": "أهداف التعلم + دليل PDF",
+                "en": "Objectives + PDF guide"
+              },
+              {
+                "ar": "لمحة سريعة: الذكاء الاصطناعي",
+                "en": "Quick look: artificial intelligence"
+              },
+              {
+                "ar": "مهمتان",
+                "en": "Two tasks"
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التنقل واستخدام الموارد الرقمية",
+              "en": "Navigating and using digital resources"
+            },
+            "desc": {
+              "ar": "كيف يُستخدم المورد الرقمي بطريقة صحيحة، ومفهوم رفع الملفات.",
+              "en": "How to use a digital resource properly, and what uploading a file means."
+            },
+            "parts": [
+              {
+                "ar": "فيديو توضيحي",
+                "en": "Demonstration video"
+              },
+              {
+                "ar": "مفهوم رفع الملفات",
+                "en": "The concept of file upload"
+              },
+              {
+                "ar": "أهداف التعلم",
+                "en": "Objectives"
+              },
+              {
+                "ar": "لمحة سريعة: أجهزة الاستشعار",
+                "en": "Quick look: sensors"
+              },
+              {
+                "ar": "مهمة تطبيقية",
+                "en": "Applied task"
+              },
+              {
+                "ar": "سؤال: شارك بفكرة جديدة",
+                "en": "Prompt: share a new idea"
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "رفع ملف وتسليمه",
+              "en": "Uploading and submitting a file"
+            },
+            "desc": {
+              "ar": "المهارة التي يتوقف عليها كل ما بعدها: أن يرفع الطالب ملفًا ويسلّمه في المكان الصحيح.",
+              "en": "The skill everything else depends on: a student uploading a file and submitting it in the right place."
+            },
+            "parts": [
+              {
+                "ar": "فيديو خطوة بخطوة",
+                "en": "Step-by-step video"
+              },
+              {
+                "ar": "مفهوم المهارة",
+                "en": "The concept"
+              },
+              {
+                "ar": "أهداف التعلم",
+                "en": "Objectives"
+              },
+              {
+                "ar": "لمحة سريعة: Scratch",
+                "en": "Quick look: Scratch"
+              },
+              {
+                "ar": "مهمة التسليم",
+                "en": "Submission task"
+              },
+              {
+                "ar": "سؤال: شارك نصيحة لزميلك",
+                "en": "Prompt: share a tip with a classmate"
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التفاعل والمشاركة الرقمية",
+              "en": "Digital interaction and participation"
+            },
+            "desc": {
+              "ar": "كيف يشارك الطالب فكرة مفيدة، وما الفرق بين التعليق المفيد والتعليق المجامل.",
+              "en": "How a student contributes a useful idea, and the difference between a useful comment and a polite one."
+            },
+            "parts": [
+              {
+                "ar": "فيديو توضيحي",
+                "en": "Demonstration video"
+              },
+              {
+                "ar": "مفهوم التفاعل الرقمي",
+                "en": "The concept"
+              },
+              {
+                "ar": "أهداف التعلم",
+                "en": "Objectives"
+              },
+              {
+                "ar": "لمحة سريعة: الروبوت",
+                "en": "Quick look: robotics"
+              },
+              {
+                "ar": "مهمة التفاعل",
+                "en": "Interaction task"
+              },
+              {
+                "ar": "حائط SKIP على Padlet",
+                "en": "The SKIP Wall on Padlet"
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "التفاعل المباشر عبر Google Meet",
+              "en": "Live interaction on Google Meet"
+            },
+            "desc": {
+              "ar": "الانتقال من التفاعل غير المتزامن إلى جلسة مباشرة، بقواعد حضور ومشاركة.",
+              "en": "Moving from asynchronous interaction to a live session, with rules for attending and taking part."
+            },
+            "parts": [
+              {
+                "ar": "فيديو توضيحي",
+                "en": "Demonstration video"
+              },
+              {
+                "ar": "مفهوم التفاعل التزامني",
+                "en": "The concept of synchronous interaction"
+              },
+              {
+                "ar": "أهداف التعلم",
+                "en": "Objectives"
+              },
+              {
+                "ar": "لمحة سريعة: Python",
+                "en": "Quick look: Python"
+              },
+              {
+                "ar": "رابط جلسة Meet",
+                "en": "Meet session link"
+              },
+              {
+                "ar": "مهمة تأملية",
+                "en": "Reflection task"
+              }
+            ]
+          },
+          {
+            "title": {
+              "ar": "مشروع تشاركي ختامي",
+              "en": "Final collaborative project"
+            },
+            "desc": {
+              "ar": "مشروع ثنائي يُنهي به الطالب المقرر، ثم تحسين العمل بعد التغذية الراجعة.",
+              "en": "A paired project that closes the course, followed by improving the work after feedback."
+            },
+            "parts": [
+              {
+                "ar": "فيديو توضيحي",
+                "en": "Demonstration video"
+              },
+              {
+                "ar": "مفهوم التفاعل والتشارك",
+                "en": "The concept of collaboration"
+              },
+              {
+                "ar": "أهداف التعلم",
+                "en": "Objectives"
+              },
+              {
+                "ar": "لمحة سريعة: المتغيرات في Python",
+                "en": "Quick look: variables in Python"
+              },
+              {
+                "ar": "مشروع ثنائي",
+                "en": "Paired project"
+              },
+              {
+                "ar": "تحسين بعد التغذية الراجعة",
+                "en": "Improve after feedback"
+              }
+            ]
+          }
+        ],
+        "tools": [
+          {
+            "ar": "Google Classroom",
+            "en": "Google Classroom"
+          },
+          {
+            "ar": "Padlet",
+            "en": "Padlet"
+          },
+          {
+            "ar": "Google Meet",
+            "en": "Google Meet"
+          },
+          {
+            "ar": "Scratch",
+            "en": "Scratch"
+          },
+          {
+            "ar": "Python",
+            "en": "Python"
+          },
+          {
+            "ar": "أدوات الذكاء الاصطناعي",
+            "en": "AI tools"
+          }
+        ],
+        "figures": [
+          {
+            "src": "assets/img/skip-infographic.jpg",
+            "width": 512,
+            "alt": {
+              "ar": "إنفوجراف من تصميم نورهان يشرح أبعاد اختيار اسم SKIP الأربعة، ومعنى S K I P: المشاركة وبناء المعرفة والتفاعل والممارسة.",
+              "en": "An infographic by Nourhan explaining the four dimensions behind the name SKIP and what S K I P stands for: Share, Knowledge Building, Interaction, Practice."
+            },
+            "caption": {
+              "ar": "من تصميم نورهان: تفسير اختيار اسم SKIP داخل بيئة التعلّم الإلكتروني التشاركي. الأبعاد الأربعة: اللغوي، والتربوي، والبنائي العربي، والوظيفي.",
+              "en": "Designed by Nourhan: the reasoning behind the name SKIP inside a participatory e-learning environment. Four dimensions: linguistic, educational, Arabic structural, and functional."
+            }
+          }
+        ],
         "results": {
           "ar": "",
           "en": ""
         }
+      },
+      "role": {
+        "ar": "معلمة الصف وموجهته",
+        "en": "Class teacher and supervisor"
+      },
+      "period": {
+        "ar": "الفصل الدراسي الثاني من العام الدراسي السابق",
+        "en": "Second term of the previous academic year"
       }
     },
     {
@@ -1280,6 +1606,56 @@
       "email": "entry.1382629081",
       "service": "entry.1243181966",
       "message": "entry.225955685"
+    }
+  },
+  "caseLabels": {
+    "problem": {
+      "ar": "المشكلة والفرضية التصميمية",
+      "en": "The problem and the design premise"
+    },
+    "audience": {
+      "ar": "الجمهور والسياق",
+      "en": "Audience and context"
+    },
+    "approach": {
+      "ar": "التصميم",
+      "en": "The design"
+    },
+    "modules": {
+      "ar": "الوحدات",
+      "en": "The modules"
+    },
+    "tools": {
+      "ar": "الأدوات",
+      "en": "Tools"
+    },
+    "evidence": {
+      "ar": "أثر التصميم",
+      "en": "Design evidence"
+    },
+    "results": {
+      "ar": "النتائج",
+      "en": "Results"
+    },
+    "role": {
+      "ar": "الدور",
+      "en": "Role"
+    },
+    "period": {
+      "ar": "الفترة",
+      "en": "Period"
+    },
+    "type": {
+      "ar": "نوع العمل",
+      "en": "Work type"
+    },
+    "real": {
+      "ar": "عمل منفّذ",
+      "en": "Delivered work"
+    },
+    "sample": {
+      "ar": "نموذج",
+      "en": "Sample"
     }
   }
 }
