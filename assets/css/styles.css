@@ -196,6 +196,7 @@ html[lang="en"] .hero__lead{line-height:1.75}
 .plate__label{
   position:absolute;inset-block-start:32px;inset-inline:0;text-align:center;
   font-size:.8rem;color:var(--beige);opacity:.85;letter-spacing:0;
+  padding-inline:clamp(58px,16%,84px);
 }
 .chipcard{
   position:absolute;inset-block-end:-26px;inset-inline-start:-22px;
@@ -424,6 +425,8 @@ html[lang="ar"] .modal__label{letter-spacing:0;text-transform:none;font-family:v
   .hero__cta .btn{flex:1 1 auto}
   .brand__name{font-size:.76rem}
   .brand__sub{font-size:.5rem}
+  .plate__label{font-size:.68rem;letter-spacing:.06em;padding-inline:62px;inset-block-start:24px}
+  .plate__seal{width:38px;height:38px;inset-block-start:20px;inset-inline-end:20px}
 }
 
 @media (prefers-reduced-motion:reduce){
