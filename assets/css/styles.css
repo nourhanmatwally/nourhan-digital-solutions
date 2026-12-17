@@ -603,3 +603,10 @@ html[lang="ar"] .model__sub{letter-spacing:0;text-transform:none;font-family:var
 /* steps inside a narrow column (about page approach list) */
 .block .steps{grid-template-columns:repeat(2,1fr)}
 @media (max-width:640px){.block .steps{grid-template-columns:1fr}}
+
+/* portrait: top of the bio column on phones, top of the side column on desktop */
+.about__portrait--top{display:none}
+@media (max-width:900px){
+  .about__portrait--top{display:block}
+  .about__portrait--side{display:none}
+}

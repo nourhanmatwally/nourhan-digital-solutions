@@ -346,8 +346,9 @@
         appr.appendChild(li);
       });
     }
-    var portrait = $('#aboutPortrait');
-    if (portrait) portrait.alt = pick(get('aboutPage.portraitAlt'), lang) || '';
+    document.querySelectorAll('.aboutPortrait').forEach(function (img) {
+      img.alt = pick(get('aboutPage.portraitAlt'), lang) || img.alt;
+    });
   }
 
   /* ---------- case study ---------- */
