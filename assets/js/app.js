@@ -380,6 +380,48 @@
     root.appendChild(caseSection(pick(labels.audience, lang), project.detail.audience));
     root.appendChild(caseSection(pick(labels.approach, lang), project.detail.approach));
 
+    var model = project.detail.model;
+    if (model) {
+      var mSec = el('section', 'case__section model');
+      mSec.appendChild(el('p', 'eyebrow eyebrow--ar', pick(model.eyebrow, lang)));
+      mSec.appendChild(el('h2', 'case__h', pick(model.title, lang)));
+      mSec.appendChild(el('p', 'case__p', pick(model.lead, lang)));
+      var grid = el('div', 'model__grid');
+      (model.components || []).forEach(function (c) {
+        var card = el('article', 'mcard');
+        var top = el('div', 'mcard__top');
+        top.appendChild(el('span', 'mcard__k', pick(c.k, lang)));
+        top.appendChild(el('span', 'mcard__en', c.en || ''));
+        card.appendChild(top);
+        card.appendChild(el('h3', 'mcard__title', pick(c.title, lang)));
+        card.appendChild(el('p', 'mcard__body', pick(c.body, lang)));
+        grid.appendChild(card);
+      });
+      mSec.appendChild(grid);
+      if ((model.acro || []).length) {
+        mSec.appendChild(el('h3', 'model__sub', pick(model.acroTitle, lang)));
+        var acro = el('div', 'acro');
+        (model.acro || []).forEach(function (a) {
+          var item = el('div', 'acro__item');
+          item.appendChild(el('span', 'acro__letter', a.letter));
+          var wrap = el('div', 'acro__body');
+          wrap.appendChild(el('span', 'acro__name', a.name));
+          wrap.appendChild(el('p', 'acro__text', pick(a.body, lang)));
+          item.appendChild(wrap);
+          acro.appendChild(item);
+        });
+        mSec.appendChild(acro);
+      }
+      var th = el('div', 'model__note');
+      th.appendChild(el('h3', 'model__sub', pick(model.theoryTitle, lang)));
+      th.appendChild(el('p', null, pick(model.theory, lang)));
+      th.appendChild(el('h3', 'model__sub', pick(model.summaryTitle, lang)));
+      th.appendChild(el('p', 'model__summary', pick(model.summary, lang)));
+      mSec.appendChild(th);
+      mSec.appendChild(el('p', 'model__credit', pick(model.credit, lang)));
+      root.appendChild(mSec);
+    }
+
     var mods = project.detail.modules || [];
     var modSec = el('section', 'case__section');
     modSec.appendChild(el('h2', 'case__h', pick(labels.modules, lang)));

@@ -1243,23 +1243,144 @@
             "en": "AI tools"
           }
         ],
-        "figures": [
-          {
-            "src": "assets/img/skip-infographic.jpg",
-            "width": 512,
-            "alt": {
-              "ar": "إنفوجراف من تصميم نورهان يشرح أبعاد اختيار اسم SKIP الأربعة، ومعنى S K I P: المشاركة وبناء المعرفة والتفاعل والممارسة.",
-              "en": "An infographic by Nourhan explaining the four dimensions behind the name SKIP and what S K I P stands for: Share, Knowledge Building, Interaction, Practice."
-            },
-            "caption": {
-              "ar": "من تصميم نورهان: تفسير اختيار اسم SKIP داخل بيئة التعلّم الإلكتروني التشاركي. الأبعاد الأربعة: اللغوي، والتربوي، والبنائي العربي، والوظيفي.",
-              "en": "Designed by Nourhan: the reasoning behind the name SKIP inside a participatory e-learning environment. Four dimensions: linguistic, educational, Arabic structural, and functional."
-            }
-          }
-        ],
+        "figures": [],
         "results": {
           "ar": "",
           "en": ""
+        },
+        "model": {
+          "eyebrow": {
+            "ar": "الاسم",
+            "en": "The name"
+          },
+          "title": {
+            "ar": "لماذا اسم SKIP",
+            "en": "Why the name SKIP"
+          },
+          "lead": {
+            "ar": "لم يُختَر الاسم عشوائيًا. جاء ليصف مفهومًا تربويًا داخل بيئة تعلّم إلكتروني تشاركي، لا ليسمّي مقررًا فقط.",
+            "en": "The name was not chosen at random. It was chosen to describe an educational concept inside a participatory e-learning environment, not just to label a course."
+          },
+          "components": [
+            {
+              "k": {
+                "ar": "أولًا",
+                "en": "First"
+              },
+              "en": "Individual",
+              "title": {
+                "ar": "المكوّن الفردي",
+                "en": "The individual component"
+              },
+              "body": {
+                "ar": "تعلّم ذاتي يبدأ به الطالب مع المحتوى قبل العمل الجماعي، فيبني الاستقلالية والتفكير النقدي قبل أن ينتقل إلى المشاركة.",
+                "en": "Self-directed learning where the student works with the content alone before group work, building independence and critical thinking before moving into participation."
+              }
+            },
+            {
+              "k": {
+                "ar": "ثانيًا",
+                "en": "Second"
+              },
+              "en": "Educational",
+              "title": {
+                "ar": "المكوّن التربوي",
+                "en": "The educational component"
+              },
+              "body": {
+                "ar": "محتوى منظّم حول أهداف واضحة، وأنشطة تبني المهارة والمعرفة: التعلّم بالممارسة، والمشاركة الفعّالة، والتعاون بين المتعلمين، والتعلّم القائم على المشروعات.",
+                "en": "Content organised around clear objectives, with activities that build skill and knowledge: learning by doing, active participation, learners working together, and project-based work."
+              }
+            },
+            {
+              "k": {
+                "ar": "ثالثًا",
+                "en": "Third"
+              },
+              "en": "Arabic structural",
+              "title": {
+                "ar": "المكوّن البنائي العربي",
+                "en": "The Arabic structural component"
+              },
+              "body": {
+                "ar": "بناء معرفي تراكمي: الجديد يتصل بما يعرفه الطالب من قبل، ويُصاغ بما يناسب بنية العربية ونطقها، فيصير الاسم سهلًا على المتعلّم العربي.",
+                "en": "Cumulative knowledge building: the new attaches to what the student already knows, phrased to suit Arabic structure and pronunciation, so the name sits easily with an Arabic-speaking learner."
+              }
+            },
+            {
+              "k": {
+                "ar": "رابعًا",
+                "en": "Fourth"
+              },
+              "en": "Learning environment",
+              "title": {
+                "ar": "مكوّن بيئة التعلّم",
+                "en": "The learning environment component"
+              },
+              "body": {
+                "ar": "بيئة تعلّم إلكتروني تشاركي تقوم على أدوات رقمية ومحتوى وتفاعل اجتماعي ودعم من المعلم والزملاء، لا على المحتوى وحده.",
+                "en": "A participatory e-learning environment built on digital tools, content, social interaction and support from the teacher and peers, not on content alone."
+              }
+            }
+          ],
+          "acroTitle": {
+            "ar": "ما يقوله كل حرف",
+            "en": "What each letter stands for"
+          },
+          "acro": [
+            {
+              "letter": "S",
+              "name": "Share",
+              "body": {
+                "ar": "مشاركة المعرفة والخبرات بين المتعلمين داخل البيئة التعليمية.",
+                "en": "Sharing knowledge and experience between learners inside the environment."
+              }
+            },
+            {
+              "letter": "K",
+              "name": "Knowledge Building",
+              "body": {
+                "ar": "بناء المعرفة بشكل جماعي داخل الفصل، وربطها بخبرات المتعلم السابقة.",
+                "en": "Building knowledge collectively in the class, and connecting it to what the learner already knows."
+              }
+            },
+            {
+              "letter": "I",
+              "name": "Interaction",
+              "body": {
+                "ar": "تفاعل مستمر بين المتعلمين والمعلم، لا استقبال سلبي للمحتوى.",
+                "en": "Continuous interaction between learners and teacher, not passive reception of content."
+              }
+            },
+            {
+              "letter": "P",
+              "name": "Practice",
+              "body": {
+                "ar": "تطبيق عملي للمهارات داخل بيئة التعلّم، لأن المهارة تُثبت بالفعل.",
+                "en": "Practical application of the skills inside the environment, because a skill is proven by doing."
+              }
+            }
+          ],
+          "theoryTitle": {
+            "ar": "الأساس النظري",
+            "en": "The theoretical grounding"
+          },
+          "theory": {
+            "ar": "يتوافق التصميم مع البنائية الاجتماعية (Social Constructivism) التي ترى أن التعلّم يحدث بالتفاعل الاجتماعي، ومع الاتصالية (Connectivism) التي ترى أن المعرفة تُبنى عبر الشبكة والروابط، ومع التعلّم التشاركي القائم على المتعلّم.",
+            "en": "The design sits with social constructivism, where learning happens through social interaction; with connectivism, where knowledge is built across a network of connections; and with participatory, learner-centred learning."
+          },
+          "summaryTitle": {
+            "ar": "الخلاصة",
+            "en": "In short"
+          },
+          "summary": {
+            "ar": "بعد هذا التحليل لم يعد SKIP اسمًا لمقرر، بل صار يوصف فلسفة العمل كاملة: كيف يتعلّم الطالب، وكيف يشارك، وكيف تُبنى المعرفة داخل البيئة.",
+            "en": "After this analysis SKIP is no longer the name of a course. It describes the whole philosophy of the work: how a student learns, how they take part, and how knowledge is built inside the environment."
+          },
+          "credit": {
+            "ar": "مبني على إنفوجراف من تصميم نورهان متولي، أعيد تصميمه هنا بصفحة ويب ليكون واضحًا على أي شاشة.",
+            "en": "Built on an infographic designed by Nourhan Matwally, rebuilt here as a web page so it stays sharp on any screen."
+          }
         }
       },
       "role": {
