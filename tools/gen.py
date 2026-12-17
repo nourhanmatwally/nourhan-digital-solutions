@@ -317,7 +317,7 @@ ABOUT_BODY = phero('aboutPage') + '''
       <div>
         <div class="block">
           <div class="about__media">
-            <img id="aboutPortrait" src="assets/img/portrait.jpg" alt="" width="692" height="865" loading="lazy" decoding="async">
+            <img id="aboutPortrait" src="assets/img/portrait.jpg" alt="نورهان متولي في صورة شخصية" width="692" height="865" loading="lazy" decoding="async">
           </div>
         </div>
         <div class="block">
