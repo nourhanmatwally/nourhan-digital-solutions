@@ -582,5 +582,704 @@
       "ar": "البريد الإلكتروني",
       "en": "Email"
     }
+  },
+  "ui": {
+    "loading": {
+      "ar": "جارٍ التحميل…",
+      "en": "Loading…"
+    },
+    "slotPending": {
+      "ar": "قيد الإعداد",
+      "en": "In progress"
+    },
+    "slotNote": {
+      "ar": "هذا القسم جاهز، وينتظر المحتوى النهائي.",
+      "en": "This section is ready and waiting for its final content."
+    },
+    "deliverables": {
+      "ar": "ما تحصل عليه",
+      "en": "What you get"
+    },
+    "forWho": {
+      "ar": "لمن هذه الخدمة",
+      "en": "Who it is for"
+    },
+    "viewService": {
+      "ar": "تفاصيل الخدمة",
+      "en": "Service details"
+    },
+    "viewCase": {
+      "ar": "اقرأ دراسة الحالة",
+      "en": "Read the case study"
+    },
+    "backToWork": {
+      "ar": "كل الأعمال",
+      "en": "All work"
+    },
+    "backHome": {
+      "ar": "الرئيسية",
+      "en": "Home"
+    },
+    "requestThis": {
+      "ar": "اطلب هذه الخدمة",
+      "en": "Request this service"
+    },
+    "send": {
+      "ar": "أرسل الطلب",
+      "en": "Send request"
+    },
+    "sending": {
+      "ar": "جارٍ الإرسال…",
+      "en": "Sending…"
+    },
+    "required": {
+      "ar": "مطلوب",
+      "en": "Required"
+    },
+    "step": {
+      "ar": "الخطوة",
+      "en": "Step"
+    }
+  },
+  "servicesPage": {
+    "eyebrow": {
+      "ar": "الخدمات",
+      "en": "Services"
+    },
+    "title": {
+      "ar": "أربع وحدات، أساس واحد",
+      "en": "Four service units, one foundation"
+    },
+    "lead": {
+      "ar": "كل وحدة لها مخرجات محددة وحدود واضحة. التصميم التعليمي هو الأصل، والوحدات الثلاث الأخرى تُطلب عادةً معه أو بعد أن يكون أساس التعلّم قائمًا.",
+      "en": "Each unit has defined deliverables and clear boundaries. Instructional design is the root; the other three are usually commissioned alongside it, or after the learning foundation is in place."
+    },
+    "coreTag": {
+      "ar": "التخصص الأساسي",
+      "en": "Core practice"
+    },
+    "supportTag": {
+      "ar": "امتداد للتخصص",
+      "en": "Extension"
+    },
+    "units": [
+      {
+        "id": "instructional",
+        "core": true,
+        "title": {
+          "ar": "التصميم التعليمي",
+          "en": "Instructional Design"
+        },
+        "scope": {
+          "ar": "بيئات تعلّم ومقررات إلكترونية",
+          "en": "Learning environments and e-courses"
+        },
+        "lead": {
+          "ar": "أبني تجربة تعلّم كاملة، من الهدف إلى النشاط إلى القياس، بدل أن أضع محتوى في قالب جاهز.",
+          "en": "I build a complete learning experience, from objective to activity to assessment, instead of pouring content into a template."
+        },
+        "forWho": {
+          "ar": "لمعلم أو مؤسسة تعليمية أو مركز تدريب لديه محتوى موجود ويحتاج إلى تحويله إلى مقرر يُدار ويُقاس.",
+          "en": "For a teacher, school or training centre that already has content and needs it turned into a course that can be run and assessed."
+        },
+        "deliverables": [
+          {
+            "ar": "تحليل الاحتياج وتحديد الفجوة التعليمية",
+            "en": "Needs analysis and a clear statement of the learning gap"
+          },
+          {
+            "ar": "أهداف تعلّم مكتوبة وقابلة للقياس",
+            "en": "Written, measurable learning objectives"
+          },
+          {
+            "ar": "خطة وحدات متدرّجة بأنشطة ومهام لكل وحدة",
+            "en": "A sequenced unit plan with activities and tasks per unit"
+          },
+          {
+            "ar": "بناء المقرر على منصة التعلّم، مثل Google Classroom",
+            "en": "Course build on the learning platform, such as Google Classroom"
+          },
+          {
+            "ar": "دليل تسليم للمعلم: كيف يُدار المقرر ويُقيَّم ويُحدَّث",
+            "en": "A handover guide for the teacher: how the course runs, is assessed and is updated"
+          }
+        ]
+      },
+      {
+        "id": "digital",
+        "core": false,
+        "title": {
+          "ar": "التصميم الرقمي",
+          "en": "Digital Design"
+        },
+        "scope": {
+          "ar": "عروض وكتب وأدلة إلكترونية",
+          "en": "Presentations, books and digital guides"
+        },
+        "lead": {
+          "ar": "أحوّل المحتوى الجاهز إلى مادة تُقرأ وتُفهم: تسلسل بصري واضح، وهرم قراءة، وتنسيق يخدم المحتوى لا يزاحمه.",
+          "en": "I turn finished content into material people can actually read: clear visual hierarchy, a readable structure, and layout that serves the content instead of competing with it."
+        },
+        "forWho": {
+          "ar": "لمن لديه محتوى علمي أو تدريبي ويحتاج إلى عرض أو دليل أو كتاب إلكتروني بمستوى مهني.",
+          "en": "For anyone with academic or training content who needs a presentation, guide or e-book at a professional standard."
+        },
+        "deliverables": [
+          {
+            "ar": "قالب بصري موحّد للعرض أو الدليل",
+            "en": "A consistent visual template for the deck or guide"
+          },
+          {
+            "ar": "تحويل المحتوى إلى تسلسل شرائح أو صفحات",
+            "en": "Content turned into a slide or page sequence"
+          },
+          {
+            "ar": "تنسيق يصلح للشاشة والطباعة معًا",
+            "en": "Layout that works on screen and in print"
+          },
+          {
+            "ar": "الملفات المصدرية قابلة للتعديل بعد التسليم",
+            "en": "Editable source files after delivery"
+          },
+          {
+            "ar": "نسخة PDF جاهزة للنشر أو التوزيع",
+            "en": "A press-ready PDF for publishing or distribution"
+          }
+        ]
+      },
+      {
+        "id": "research",
+        "core": false,
+        "title": {
+          "ar": "الخدمات البحثية",
+          "en": "Research Services"
+        },
+        "scope": {
+          "ar": "تنسيق وتحليل إحصائي",
+          "en": "Formatting and statistical analysis"
+        },
+        "lead": {
+          "ar": "أساعد الباحث على أن يخرج عمله بشكل متّسق ومقروء، وأن يفهم نتائجه قبل أن يكتب عنها.",
+          "en": "I help a researcher bring the work out consistent and readable, and understand the results before writing about them."
+        },
+        "forWho": {
+          "ar": "لطالب دراسات عليا أو باحث لديه بيانات أو مسودة ويحتاج إلى تنسيق دقيق وتحليل واضح.",
+          "en": "For a postgraduate student or researcher with data or a draft who needs precise formatting and clear analysis."
+        },
+        "deliverables": [
+          {
+            "ar": "تنسيق المراجع والهوامش حسب الدليل المطلوب",
+            "en": "References and notes formatted to the required style guide"
+          },
+          {
+            "ar": "مراجعة الاتساق: العناوين والجداول والترقيم",
+            "en": "Consistency review: headings, tables, numbering"
+          },
+          {
+            "ar": "تحليل إحصائي على SPSS مع الجداول",
+            "en": "Statistical analysis in SPSS with output tables"
+          },
+          {
+            "ar": "تفسير النتائج بلغة واضحة غير منقوصة",
+            "en": "An interpretation of the results in plain, complete language"
+          },
+          {
+            "ar": "ملف نهائي جاهز للتسليم الأكاديمي",
+            "en": "A final file ready for academic submission"
+          }
+        ]
+      },
+      {
+        "id": "solutions",
+        "core": false,
+        "title": {
+          "ar": "الحلول الرقمية",
+          "en": "Digital Solutions"
+        },
+        "scope": {
+          "ar": "تنظيم وإدارة المحتوى",
+          "en": "Content organisation and management"
+        },
+        "lead": {
+          "ar": "أرتّب ما تراكم: ملفات ومحتوى وصلاحيات، في نظام يستطيع الفريق استخدامه بعد أن أنتهي.",
+          "en": "I sort out what has piled up: files, content and access, into a system the team can keep using after I finish."
+        },
+        "forWho": {
+          "ar": "لفريق صغير أو معلم يعمل على محتوى كثير ويحتاج إلى بنية واضحة بدل البحث في المجلدات.",
+          "en": "For a small team or a teacher handling a lot of content who needs structure instead of folder archaeology."
+        },
+        "deliverables": [
+          {
+            "ar": "هيكل محتوى وأرشيف منظّم بالمجلدات والتسمية",
+            "en": "A content structure and archive organised by folder and naming"
+          },
+          {
+            "ar": "نظام تسمية وإصدارات واضح للملفات",
+            "en": "A clear naming and versioning system"
+          },
+          {
+            "ar": "جداول أو نماذج لإدارة المحتوى والمهام",
+            "en": "Sheets or forms to manage content and tasks"
+          },
+          {
+            "ar": "إعداد مساحة عمل رقمية مشتركة بصلاحيات مناسبة",
+            "en": "A shared digital workspace set up with appropriate access"
+          },
+          {
+            "ar": "دليل استخدام قصير للفريق",
+            "en": "A short usage guide for the team"
+          }
+        ]
+      }
+    ],
+    "processTitle": {
+      "ar": "كيف يسير العمل",
+      "en": "How the work runs"
+    },
+    "process": [
+      {
+        "t": {
+          "ar": "مكالمة قصيرة",
+          "en": "A short call"
+        },
+        "d": {
+          "ar": "نحدد الاحتياج والجمهور والموعد. لا أبدأ قبل أن يكون الهدف واضحًا.",
+          "en": "We settle the need, the audience and the deadline. I do not start before the objective is clear."
+        }
+      },
+      {
+        "t": {
+          "ar": "عرض مكتوب",
+          "en": "A written proposal"
+        },
+        "d": {
+          "ar": "نطاق العمل والمخرجات والموعد والسعر، في صفحة واحدة قبل أي دفع.",
+          "en": "Scope, deliverables, deadline and price on one page, before any payment."
+        }
+      },
+      {
+        "t": {
+          "ar": "التنفيذ والمراجعة",
+          "en": "Build and review"
+        },
+        "d": {
+          "ar": "أعمل على مراحل، وتراجع كل مرحلة قبل الانتقال إلى التالية.",
+          "en": "I work in stages, and you review each stage before the next begins."
+        }
+      },
+      {
+        "t": {
+          "ar": "التسليم",
+          "en": "Handover"
+        },
+        "d": {
+          "ar": "الملفات المصدرية ودليل الاستخدام، ثم متابعة قصيرة بعد التسليم.",
+          "en": "Source files and a usage guide, then a short follow-up after delivery."
+        }
+      }
+    ],
+    "ctaTitle": {
+      "ar": "لم تجد ما يطابق احتياجك؟ اكتبه كما هو.",
+      "en": "Nothing here matches what you need? Write it as it is."
+    },
+    "ctaButton": {
+      "ar": "أرسل طلبًا",
+      "en": "Send a request"
+    }
+  },
+  "portfolioPage": {
+    "eyebrow": {
+      "ar": "أعمالي",
+      "en": "Portfolio"
+    },
+    "title": {
+      "ar": "أعمال مختارة",
+      "en": "Selected work"
+    },
+    "lead": {
+      "ar": "دراستان من العمل الحقيقي، وأمثلة توضيحية لأسلوب التخطيط البصري. كل ما ليس عملًا منفّذًا موسوم بوضوح.",
+      "en": "Two pieces of real work, and illustrative samples of how the work is planned. Anything that is not delivered work is labelled as such."
+    },
+    "filtersLabel": {
+      "ar": "تصفية حسب النوع",
+      "en": "Filter by type"
+    }
+  },
+  "projects": [
+    {
+      "id": "skip",
+      "slug": "skip",
+      "cat": "instructional",
+      "status": "case",
+      "title": {
+        "ar": "SKIP — مهارات الفصل الافتراضي",
+        "en": "SKIP — Virtual classroom skills"
+      },
+      "summary": {
+        "ar": "مقرر من ست وحدات يعلّم طلاب الصف الأول الإعدادي كيف يتعلّمون داخل فصل رقمي: من الدخول إلى البيئة حتى مشروع تشاركي ختامي.",
+        "en": "A six-module course that teaches first-year preparatory students how to learn inside a digital classroom: from entering the environment to a final collaborative project."
+      },
+      "meta": {
+        "ar": "تصميم تعليمي · مقرر إلكتروني · Google Classroom",
+        "en": "Instructional design · e-course · Google Classroom"
+      },
+      "cover": "assets/img/sample-01.svg",
+      "detail": {
+        "problem": {
+          "ar": "",
+          "en": ""
+        },
+        "audience": {
+          "ar": "",
+          "en": ""
+        },
+        "approach": {
+          "ar": "",
+          "en": ""
+        },
+        "modules": [],
+        "tools": [],
+        "results": {
+          "ar": "",
+          "en": ""
+        }
+      }
+    },
+    {
+      "id": "e-guide",
+      "slug": "e-guide",
+      "cat": "digital",
+      "status": "product",
+      "title": {
+        "ar": "الدليل الإلكتروني",
+        "en": "The digital guide"
+      },
+      "summary": {
+        "ar": "مثال على تصميم منتج رقمي: محتوى تعليمي في دليل يُقرأ على الشاشة ويُطبع، بقالب بصري واحد.",
+        "en": "A digital product design sample: educational content in a guide that reads on screen and prints, on one visual system."
+      },
+      "meta": {
+        "ar": "تصميم منتج رقمي · كتاب إلكتروني",
+        "en": "Digital product design · e-book"
+      },
+      "cover": "assets/img/sample-02.svg",
+      "detail": {
+        "problem": {
+          "ar": "",
+          "en": ""
+        },
+        "audience": {
+          "ar": "",
+          "en": ""
+        },
+        "approach": {
+          "ar": "",
+          "en": ""
+        },
+        "modules": [],
+        "tools": [],
+        "results": {
+          "ar": "",
+          "en": ""
+        }
+      }
+    }
+  ],
+  "aboutPage": {
+    "eyebrow": {
+      "ar": "من أنا",
+      "en": "About"
+    },
+    "title": {
+      "ar": "أخصائية تكنولوجيا تعليم ومصمّمة تعليمية",
+      "en": "Educational technology specialist and instructional designer"
+    },
+    "lead": {
+      "ar": "أعمل على تحويل المحتوى الأكاديمي إلى تجربة تعلّم منظّمة، وأصمّم البيئات الرقمية التي تُدار فيها هذه التجربة.",
+      "en": "I turn academic content into a structured learning experience, and design the digital environments where that experience runs."
+    },
+    "bio": [
+      {
+        "ar": "بدأت من الخدمة الاجتماعية، ثم انتقلت إلى تكنولوجيا التعليم. هذا الانتقال هو ما يجعل عملي مختلفًا: أنظر إلى المتعلّم أولًا، وإلى المهارة التي يحتاجها، ثم إلى التقنية التي تخدمها.",
+        "en": "I started in social work and moved into educational technology. That move is what shapes the work: I look at the learner first, at the skill they need second, and at the technology that serves it third."
+      },
+      {
+        "ar": "عملت في تدريب التنمية البشرية والمهارات اللينة وإعداد المعلمين، ودرست تكنولوجيا التعليم في دبلوم متخصص ثم في مرحلة الماجستير. أبحث حاليًا في مجال تكنولوجيا التعليم، ولم أنتهِ من الرسالة بعد.",
+        "en": "I have trained in human development, soft skills and teacher preparation, and studied educational technology through a special diploma and then a master’s. My research in educational technology is ongoing; the thesis is not finished."
+      },
+      {
+        "ar": "أعمل بالعربية والإنجليزية، وأصمّم ما أستطيع الدفاع عنه أمام المتعلّم: لماذا هذا النشاط، ولماذا بهذا الترتيب، وكيف نعرف أنه نجح.",
+        "en": "I work in Arabic and English, and I design what I can defend in front of the learner: why this activity, why in this order, and how we know it worked."
+      }
+    ],
+    "qualsTitle": {
+      "ar": "المؤهلات",
+      "en": "Qualifications"
+    },
+    "quals": [
+      {
+        "ar": "ماجستير تكنولوجيا التعليم — بحث جارٍ منذ 2022",
+        "en": "Master’s in educational technology — ongoing research since 2022"
+      },
+      {
+        "ar": "تمهيدي ماجستير في تكنولوجيا التعليم، 2021–2022 — بتقدير جيد جدًا",
+        "en": "Pre-master’s in educational technology, 2021–2022 — very good"
+      },
+      {
+        "ar": "دبلوم خاص في تكنولوجيا التعليم، 2020–2021 — بتقدير جيد جدًا",
+        "en": "Special diploma in educational technology, 2020–2021 — very good"
+      },
+      {
+        "ar": "دبلوم التعليم العام، جامعة دمنهور، 2020",
+        "en": "General education diploma, Damanhur University, 2020"
+      },
+      {
+        "ar": "بكالوريوس الخدمة الاجتماعية، جامعة الإسكندرية، 2019",
+        "en": "Bachelor of social work, Alexandria University, 2019"
+      }
+    ],
+    "expTitle": {
+      "ar": "الخبرة",
+      "en": "Experience"
+    },
+    "exp": [
+      {
+        "t": {
+          "ar": "مدرّبة تنمية بشرية ومهارات لينة وإعداد معلمين",
+          "en": "Trainer in human development, soft skills and teacher preparation"
+        },
+        "d": {
+          "ar": "2024",
+          "en": "2024"
+        },
+        "x": {
+          "ar": "تدريب على مهارات التواصل والعمل الجماعي والتفكير الإبداعي، وإعداد معلمين على استخدام أدوات رقمية في التدريس.",
+          "en": "Training in communication, teamwork and creative thinking, and preparing teachers to use digital tools in teaching."
+        }
+      },
+      {
+        "t": {
+          "ar": "تدريب ميداني في الخدمة الاجتماعية والتعليم",
+          "en": "Field training in social work and education"
+        },
+        "d": {
+          "ar": "2015–2019",
+          "en": "2015–2019"
+        },
+        "x": {
+          "ar": "رعاية الشباب بكلية الحقوق جامعة الإسكندرية، وتدريب معلم بمدرسة محمد كريم، ومهارات مهنية بمدرسة خالد أبو إسماعيل، وزيارات ميدانية للخدمة الاجتماعية.",
+          "en": "Youth welfare at the Faculty of Law, Alexandria University; teacher training at Mohammed Karim School; vocational skills at Khalid Abu Ismail School; and social work field visits."
+        }
+      }
+    ],
+    "coursesTitle": {
+      "ar": "دورات مختارة",
+      "en": "Selected courses"
+    },
+    "courses": [
+      {
+        "ar": "إعداد المدربين",
+        "en": "Train the trainer"
+      },
+      {
+        "ar": "تنمية بشرية، المستويات 1–3",
+        "en": "Human development, levels 1–3"
+      },
+      {
+        "ar": "ICDL — الرخصة الدولية لقيادة الحاسب",
+        "en": "ICDL"
+      },
+      {
+        "ar": "التفكير الإيجابي والتخطيط الاستراتيجي",
+        "en": "Positive thinking and strategic planning"
+      },
+      {
+        "ar": "حل المشكلات بطريقة إبداعية",
+        "en": "Creative problem solving"
+      },
+      {
+        "ar": "لغة الجسد والإسعافات الأولية",
+        "en": "Body language and first aid"
+      }
+    ],
+    "langTitle": {
+      "ar": "اللغات",
+      "en": "Languages"
+    },
+    "langs": [
+      {
+        "k": {
+          "ar": "العربية",
+          "en": "Arabic"
+        },
+        "v": {
+          "ar": "اللغة الأم",
+          "en": "Native"
+        }
+      },
+      {
+        "k": {
+          "ar": "الإنجليزية",
+          "en": "English"
+        },
+        "v": {
+          "ar": "B2 — قراءة وكتابة واستماع وتحدث",
+          "en": "B2 — reading, writing, listening, speaking"
+        }
+      }
+    ],
+    "memberTitle": {
+      "ar": "العضوية",
+      "en": "Membership"
+    },
+    "member": {
+      "ar": "نقابة المهن الاجتماعية",
+      "en": "Syndicate of Social Professions"
+    },
+    "approachTitle": {
+      "ar": "كيف أعمل",
+      "en": "How I work"
+    },
+    "approach": [
+      {
+        "t": {
+          "ar": "الهدف قبل الأداة",
+          "en": "Objective before tool"
+        },
+        "d": {
+          "ar": "لا أختار منصة أو أداة قبل أن يكون الهدف التعليمي مكتوبًا.",
+          "en": "I do not choose a platform or a tool before the learning objective is written down."
+        }
+      },
+      {
+        "t": {
+          "ar": "تسلسل يمكن الدفاع عنه",
+          "en": "A sequence I can defend"
+        },
+        "d": {
+          "ar": "كل وحدة تعتمد على التي قبلها، ولا تُطلب مهارة لم تُدرَّس.",
+          "en": "Each unit builds on the one before it, and no skill is required before it has been taught."
+        }
+      },
+      {
+        "t": {
+          "ar": "تقييم داخل التسلسل",
+          "en": "Assessment inside the sequence"
+        },
+        "d": {
+          "ar": "التقييم جزء من التصميم، لا اختبار يُضاف في النهاية.",
+          "en": "Assessment is part of the design, not a test added at the end."
+        }
+      },
+      {
+        "t": {
+          "ar": "تسليم يبقى بعدي",
+          "en": "A handover that outlasts me"
+        },
+        "d": {
+          "ar": "ملفات ودليل يُمكّن الفريق من إدارة العمل بعد التسليم.",
+          "en": "Files and a guide that let the team run the work after handover."
+        }
+      }
+    ],
+    "ctaTitle": {
+      "ar": "تريد أن تعرف إن كان عملي مناسبًا لمشروعك؟",
+      "en": "Want to know whether this fits your project?"
+    }
+  },
+  "requestPage": {
+    "eyebrow": {
+      "ar": "طلب خدمة",
+      "en": "Service request"
+    },
+    "title": {
+      "ar": "أخبرني بالمشروع",
+      "en": "Tell me about the project"
+    },
+    "lead": {
+      "ar": "أربعة أسئلة فقط. أقرأ الطلب وأرد خلال يوم عمل، وأخبرك بصراحة إن كان خارج ما أعمله.",
+      "en": "Four questions. I read the request and reply within one working day, and I will tell you plainly if it sits outside what I do."
+    },
+    "labels": {
+      "name": {
+        "ar": "الاسم",
+        "en": "Name"
+      },
+      "email": {
+        "ar": "البريد الإلكتروني",
+        "en": "Email"
+      },
+      "service": {
+        "ar": "نوع الخدمة",
+        "en": "Service"
+      },
+      "message": {
+        "ar": "وصف المشروع",
+        "en": "Project description"
+      }
+    },
+    "placeholders": {
+      "name": {
+        "ar": "الاسم كما تحب أن أناديك به",
+        "en": "The name you would like me to use"
+      },
+      "email": {
+        "ar": "بريد تتابع عليه",
+        "en": "An address you check"
+      },
+      "message": {
+        "ar": "ما المشروع، ولمن، ومتى تحتاجه؟",
+        "en": "What is the project, who is it for, and when do you need it?"
+      }
+    },
+    "other": {
+      "ar": "خدمة أخرى أو غير متأكد",
+      "en": "Another service, or not sure yet"
+    },
+    "chooseService": {
+      "ar": "اختر الخدمة",
+      "en": "Choose a service"
+    },
+    "successTitle": {
+      "ar": "وصل الطلب",
+      "en": "Request received"
+    },
+    "successBody": {
+      "ar": "شكرًا. سأقرأ الطلب وأرد على البريد الذي كتبته خلال يوم عمل.",
+      "en": "Thank you. I will read it and reply to the address you gave within one working day."
+    },
+    "successAgain": {
+      "ar": "إرسال طلب آخر",
+      "en": "Send another request"
+    },
+    "errorTitle": {
+      "ar": "لم يُرسل الطلب",
+      "en": "The request did not send"
+    },
+    "errorBody": {
+      "ar": "حدث خطأ في الإرسال. يمكنك إرسال الطلب مباشرة بالبريد، وسيصل كما هو.",
+      "en": "Something went wrong while sending. You can send it by email instead and it will reach me just the same."
+    },
+    "fallback": {
+      "ar": "أو أرسل الطلب بالبريد مباشرة",
+      "en": "Or send it by email instead"
+    },
+    "privacy": {
+      "ar": "ما تكتبه هنا يصل إلى بريدي المهني فقط، ويُستخدم للرد على طلبك. لا يُضاف إلى أي قائمة بريدية.",
+      "en": "What you write here goes to my professional inbox and is used only to answer your request. It is not added to any mailing list."
+    },
+    "requiredNote": {
+      "ar": "الحقول الثلاثة الأولى مطلوبة.",
+      "en": "The first three fields are required."
+    }
+  },
+  "form": {
+    "endpoint": "https://docs.google.com/forms/d/e/1FAIpQLSeo7yDHKUpM_89J-GpRUGYtuBG9OCFwlVLfM1rdIjRW-CddeQ/formResponse",
+    "fields": {
+      "name": "entry.618859503",
+      "email": "entry.1382629081",
+      "service": "entry.1243181966",
+      "message": "entry.225955685"
+    }
   }
 }
